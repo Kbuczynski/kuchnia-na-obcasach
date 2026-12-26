@@ -1,4 +1,8 @@
-export const API = `https://kuchnianaobcasach.netart.com/wp-json/wp/v2/`;
+const wordpressUrl = (
+  process.env.REACT_APP_WORDPRESS_URL || "https://kuchnianaobcasach.netart.com"
+).replace(/\/+$/, "");
+
+export const API = `${wordpressUrl}/wp-json/wp/v2/`;
 
 export const POSTS_PER_PAGE = 12;
 
