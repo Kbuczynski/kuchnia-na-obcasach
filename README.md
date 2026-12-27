@@ -40,8 +40,8 @@ Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
 ## Zmiana hostingu WordPressa
 
-Frontend i domena czytelników pozostają na GitHub Pages. Bez konfiguracji
-aplikacja nadal korzysta z netart. Przed zmianą sprawdź zajęte miejsce
+Frontend i domena czytelników pozostają na GitHub Pages. Domyślny adres
+WordPressa to `https://cms.kuchnianaobcasach.com.pl`. Przed zmianą sprawdź zajęte miejsce
 (pliki z miniaturami, baza i ewentualna poczta), wersję PHP, wtyczki oraz
 to, czy w opłacie są też domena lub inne usługi.
 
@@ -55,8 +55,8 @@ to, czy w opłacie są też domena lub inne usługi.
    Różnice wymagają sprawdzenia. Nie kontroluje plików binarnych ani danych
    prywatnych. Porównaj też sumy kontrolne katalogu uploads i sprawdź panel,
    szkice oraz zapis próbnego szkicu.
-3. Wpisz `REACT_APP_WORDPRESS_URL=https://cms.kuchnianaobcasach.com.pl`
-   do ignorowanego pliku `.env.local` przed uruchomieniem lub kompilacją.
+3. Aby przetestować inny serwer, ustaw `REACT_APP_WORDPRESS_URL`
+   w ignorowanym pliku `.env.local` przed uruchomieniem lub kompilacją.
    Podaj publiczny adres instalacji bez wp-admin i wp-json. Sprawdź listę,
    stare i nowe wpisy, zdjęcia, wyszukiwanie, kategorie oraz komentarze.
    Sprawdź w sieci przeglądarki, czy nie ma zapytań do starego hosta.

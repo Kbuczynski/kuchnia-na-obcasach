@@ -1,5 +1,5 @@
 const wordpressUrl = (
-  process.env.REACT_APP_WORDPRESS_URL || "https://kuchnianaobcasach.netart.com"
+  process.env.REACT_APP_WORDPRESS_URL || "https://cms.kuchnianaobcasach.com.pl"
 ).replace(/\/+$/, "");
 
 export const API = `${wordpressUrl}/wp-json/wp/v2/`;
